@@ -16,8 +16,8 @@
   })();
 </script>
     <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
-<meta name="theme-color" content="#f9f9f6" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#0d0e0d" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f5f5f5" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0d0d0d" media="(prefers-color-scheme: dark)">
     <title>99 Имен Аллаха</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <script>
@@ -50,20 +50,20 @@
     font-display: swap;
 }
         html {
-            background-color: #f9f9f6
+            background-color: #f5f5f5
         }
         html.dark {
-            background-color: #0d0e0d
+            background-color: #0d0d0d
         }
         body {
             font-family: 'Nunito Sans', sans-serif;
-            background-color: #f9f9f6;
+            background-color: #f5f5f5;
             font-size: 0.85rem;
             touch-action: manipulation;
             -webkit-tap-highlight-color: transparent;
         }
         .dark body {
-    background-color: #0d0e0d; /* для где зарядка сверху */
+    background-color: #0d0d0d; /* для где зарядка сверху */
         }
         #searchInput::placeholder {
     color: #a5a5a5;  /* Измените цвет на свой */
@@ -205,7 +205,7 @@ height: 100hv;
     </style>
 </head>
     
-<body class="text-stone-800 dark:bg-[#0d0e0d] dark:text-stone-300 min-h-screen flex flex-col transition-colors duration-300">
+<body class="text-stone-800 dark:bg-[#0d0d0d] dark:text-stone-300 min-h-screen flex flex-col transition-colors duration-300">
 
     <svg width="0" height="0" class="absolute">
         <defs>
@@ -220,7 +220,7 @@ height: 100hv;
     </svg>
  <!--СМЕНА ВИДА СПИСОК ПЛИТКА-->
     <div class="fixed top-3 right-3 z-50 flex gap-2">
-        <button onclick="toggleView()" class="bubble relative p-2.5 rounded-full bg-stone-100/70 dark:bg-[#141614]/70 backdrop-blur-md text-stone-500 dark:text-stone-400 hover:text-stone-900 dark:hover:text-stone-100 transition-colors duration-300">
+        <button onclick="toggleView()" class="bubble relative p-2.5 rounded-full bg-stone-100/70 dark:bg-[#171717]/70 backdrop-blur-md text-stone-500 dark:text-stone-400 hover:text-stone-900 dark:hover:text-stone-100 transition-colors duration-300">
             <svg class="absolute inset-0 w-full h-full pointer-events-none" viewBox="0 0 100 100" fill="none">
                 <circle cx="50" cy="50" r="49" stroke="url(#metal-ring)" stroke-width="2.2" />
             </svg>
@@ -229,7 +229,7 @@ height: 100hv;
             </svg>
         </button>
         <!--КНОПКА СМЕНА ТЕМЫ-->
-        <button onclick="toggleTheme()" class="bubble relative p-2.5 rounded-full bg-stone-100/70 dark:bg-[#141614]/70 backdrop-blur-md text-stone-500 dark:text-stone-400 hover:text-stone-900 dark:hover:text-stone-100 transition-colors duration-300">
+        <button onclick="toggleTheme()" class="bubble relative p-2.5 rounded-full bg-stone-100/70 dark:bg-[#171717]/70 backdrop-blur-md text-stone-500 dark:text-stone-400 hover:text-stone-900 dark:hover:text-stone-100 transition-colors duration-300">
             <svg class="absolute inset-0 w-full h-full pointer-events-none" viewBox="0 0 100 100" fill="none">
                 <circle cx="50" cy="50" r="49" stroke="url(#metal-ring)" stroke-width="2.2" />
             </svg>
@@ -247,7 +247,7 @@ height: 100hv;
     
     <div class="fixed top-3 left-3 z-50 flex gap-2">
         <!-- ИНФО кнопка -->
-    <button onclick="openModalFromJSON('info.json')" class="bubble relative p-2.5 rounded-full bg-stone-100/70 dark:bg-[#141614]/70 backdrop-blur-md text-stone-500 dark:text-stone-400 hover:text-stone-900 dark:hover:text-stone-100 transition-colors duration-300">
+    <button onclick="openModalFromJSON('info.json')" class="bubble relative p-2.5 rounded-full bg-stone-100/70 dark:bg-[#171717]/70 backdrop-blur-md text-stone-500 dark:text-stone-400 hover:text-stone-900 dark:hover:text-stone-100 transition-colors duration-300">
         <!-- Металлическое кольцо -->
         <svg class="absolute inset-0 w-full h-full pointer-events-none" viewBox="0 0 100 100" fill="none">
             <circle cx="50" cy="50" r="49" stroke="url(#metal-ring)" stroke-width="2.2" />
@@ -259,7 +259,7 @@ height: 100hv;
     </button>
     
     <!-- АРАБ кнопка -->
-    <button onclick="openModalFromJSON('arabian.json')" class="bubble relative p-2.5 rounded-full bg-stone-100/70 dark:bg-[#141614]/70 backdrop-blur-md text-stone-500 dark:text-stone-400 hover:text-stone-900 dark:hover:text-stone-100 transition-colors duration-300">
+    <button onclick="openModalFromJSON('arabian.json')" class="bubble relative p-2.5 rounded-full bg-stone-100/70 dark:bg-[#171717]/70 backdrop-blur-md text-stone-500 dark:text-stone-400 hover:text-stone-900 dark:hover:text-stone-100 transition-colors duration-300">
 
         <svg class="absolute inset-0 w-full h-full pointer-events-none" viewBox="0 0 100 100" fill="none">
             <circle cx="50" cy="50" r="49" stroke="url(#metal-ring)" stroke-width="2.2" />
@@ -271,7 +271,7 @@ height: 100hv;
         </svg>
     </button>
 </div>
-    <header class="pt-10 pb-6 px-4 text-center bg-white/70 dark:bg-[#0d0e0d]/70 backdrop-blur-2xl border-b border-stone-200/50 dark:border-stone-800/60 sticky top-0 z-40 transition-colors duration-300 shadow-sm">
+    <header class="pt-10 pb-6 px-4 text-center bg-white/70 dark:bg-[#0d0d0d]/70 backdrop-blur-2xl border-b border-stone-200/50 dark:border-stone-800/60 sticky top-0 z-40 transition-colors duration-300 shadow-sm">
         <div class="max-w-2xl mx-auto flex flex-col items-center">
             <h1 class="title-font text-3xl md:text-4xl font-extrabold mb-1 tracking-tight gradient-heading" style="font-family: 'Wix Madefor Display', sans-serif;">
                 99 Имен Аллаха
@@ -288,7 +288,7 @@ height: 100hv;
 
             <div class="relative w-full max-w-md mx-auto">
                 <input type="text" id="searchInput" placeholder="Поиск по имени, переводу, номеру..."
-                class="w-full px-4 py-2 bg-stone-100/80 dark:bg-[#141614]/80 border border-stone-200/60 dark:border-stone-800 rounded-3xl focus:outline-none focus:ring-1 focus:ring-stone-400 dark:focus:ring-stone-600 focus:border-transparent transition-all duration-300 pr-10 text-stone-800 dark:text-stone-200 text-base md:text-sm">
+                class="w-full px-4 py-2 bg-stone-100/80 dark:bg-[#171717]/80 border border-stone-200/60 dark:border-stone-800 rounded-3xl focus:outline-none focus:ring-1 focus:ring-stone-400 dark:focus:ring-stone-600 focus:border-transparent transition-all duration-300 pr-10 text-stone-800 dark:text-stone-200 text-base md:text-sm">
                 <div class="absolute right-3 top-1/2 -translate-y-1/2 text-stone-400">
                     <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" class="w-4 h-4">
                         <path stroke-linecap="round" stroke-linejoin="round" d="m21 21-5.197-5.197m0 0A7.5 7.5 0 1 0 5.196 5.196a7.5 7.5 0 0 0 10.604 10.604Z" />
@@ -308,9 +308,9 @@ height: 100hv;
     </svg>2026 Прекрасные имена Аллаха.
 </footer>
 
-    <div id="fullscreenPage" class="fixed inset-0 bg-[#f9f9f6] dark:bg-[#0d0e0d] z-[70] overflow-y-auto hidden opacity-0 transition-opacity duration-300 p-4 md:p-8">
+    <div id="fullscreenPage" class="fixed inset-0 bg-[#f5f5f5] dark:bg-[#0d0d0d] z-[70] overflow-y-auto hidden opacity-0 transition-opacity duration-300 p-4 md:p-8">
         <div class="max-w-3xl mx-auto my-2 md:my-6 relative">
-            <button onclick="closeFullscreen()" class="sticky top-0 bg-[#f9f9f6]/90 dark:bg-[#0d0e0d]/90 backdrop-blur pb-4 pt-2 w-full flex items-center gap-1.5 text-stone-500 dark:text-stone-400 hover:text-stone-900 dark:hover:text-stone-100 transition-colors font-medium text-xs z-10">
+            <button onclick="closeFullscreen()" class="sticky top-0 bg-[#f5f5f5]/90 dark:bg-[#0d0d0d]/90 backdrop-blur pb-4 pt-2 w-full flex items-center gap-1.5 text-stone-500 dark:text-stone-400 hover:text-stone-900 dark:hover:text-stone-100 transition-colors font-medium text-xs z-10">
                 <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2.5" stroke="currentColor" class="w-3.5 h-3.5">
                     <path stroke-linecap="round" stroke-linejoin="round" d="M15.75 19.5L8.25 12l7.5-7.5" />
                 </svg>
@@ -337,7 +337,7 @@ height: 100hv;
                     <p id="fsRoot" class="font-light text-stone-750 dark:text-stone-280 leading-relaxed"></p>
                 </div>
 
-                <div id="fsNotesBlock" class="hidden text-xs bg-stone-100/50 dark:bg-[#141614]/50 p-4 rounded-2xl border border-stone-200/40 dark:border-stone-800/40 text-stone-600 dark:text-stone-400">
+                <div id="fsNotesBlock" class="hidden text-xs bg-stone-100/50 dark:bg-[#171717]/50 p-4 rounded-2xl border border-stone-200/40 dark:border-stone-800/40 text-stone-600 dark:text-stone-400">
                     <span id="fsNotes" class="font-medium text-stone-800 dark:text-stone-300"></span>
                 </div>
                 <div id="fsQuranSection" class="space-y-3 hidden">
@@ -393,7 +393,7 @@ function initTheme() {
         document.documentElement.classList.remove('dark');
     }
     const isDarkNow = document.documentElement.classList.contains('dark');
-    updateThemeColor(isDarkNow ? '#0d0e0d' : '#f9f9f6');
+    updateThemeColor(isDarkNow ? '#0d0d0d' : '#f5f5f5');
 }
     initTheme();
 
@@ -401,7 +401,7 @@ function toggleTheme() {
     document.documentElement.classList.toggle('dark');
     const isDark = document.documentElement.classList.contains('dark');
     localStorage.setItem('theme', isDark ? 'dark' : 'light');
-    updateThemeColor(isDark ? '#0d0e0d' : '#f9f9f6');
+    updateThemeColor(isDark ? '#0d0d0d' : '#f5f5f5');
 }
     
     function toggleView() {
@@ -501,7 +501,7 @@ function normalizeString(str) {
 
             if (currentView === 'grid') {
                 // Убрали opacity-0 в самом конце строки
-                card.className = "bg-stone-100/50 dark:bg-[#141614]/50 border border-stone-200/50 dark:border-stone-800/60 rounded-2xl p-4 md:hover:border-stone-300 dark:md:hover:border-stone-600 transition-all duration-300 cursor-pointer flex flex-col justify-between animate-card";
+                card.className = "bg-stone-100/50 dark:bg-[#171717]/50 border border-stone-200/50 dark:border-stone-800/60 rounded-2xl p-4 md:hover:border-stone-300 dark:md:hover:border-stone-600 transition-all duration-300 cursor-pointer flex flex-col justify-between animate-card";
                 card.innerHTML = `
                     <div class="flex justify-between items-baseline mb-3">
                         <!-- Заменили opacity-40 на конкретные цвета текста -->
@@ -515,7 +515,7 @@ function normalizeString(str) {
                 `;
             } else {
                 // Тоже убрали opacity-0
-                card.className = "bg-stone-100/50 dark:bg-[#141614]/50 border border-stone-200/50 dark:border-stone-800/60 rounded-xl px-5 py-3.5 md:hover:border-stone-300 dark:md:hover:border-stone-600 transition-all duration-300 cursor-pointer flex items-center justify-between animate-card";
+                card.className = "bg-stone-100/50 dark:bg-[#171717]/50 border border-stone-200/50 dark:border-stone-800/60 rounded-xl px-5 py-3.5 md:hover:border-stone-300 dark:md:hover:border-stone-600 transition-all duration-300 cursor-pointer flex items-center justify-between animate-card";
                 card.innerHTML = `
                     <div class="flex items-center gap-4">
                         <!-- Заменили opacity-40 на конкретные цвета текста -->
@@ -585,7 +585,7 @@ function normalizeString(str) {
                     wrap.setAttribute('href', ref.link_q);
                     wrap.setAttribute('target', '_blank');
                 }
-                wrap.className = "block p-4 rounded-2xl bg-stone-100/50 dark:bg-[#141614]/50 border border-stone-200/40 dark:border-stone-800/60 space-y-3 transition-colors hover:border-stone-300 dark:hover:border-stone-600";
+                wrap.className = "block p-4 rounded-2xl bg-stone-100/50 dark:bg-[#171717]/50 border border-stone-200/40 dark:border-stone-800/60 space-y-3 transition-colors hover:border-stone-300 dark:hover:border-stone-600";
                 wrap.innerHTML = `
                     <div class="flex justify-between items-center text-[10px] font-bold text-stone-400 dark:text-stone-500 uppercase tracking-widest">
                         <span>Сура ${ref.surah}, Аят ${ref.ayah}</span>
@@ -662,7 +662,7 @@ function normalizeString(str) {
                     wrap.setAttribute('href', ref.link_h);
                     wrap.setAttribute('target', '_blank');
                 }
-                wrap.className = "block p-4 rounded-2xl bg-stone-100/50 dark:bg-[#141614]/50 border border-stone-200/40 dark:border-stone-800/60 space-y-3 transition-colors" + (isLinked ? " hover:border-stone-300 dark:hover:border-stone-600" : "");
+                wrap.className = "block p-4 rounded-2xl bg-stone-100/50 dark:bg-[#171717]/50 border border-stone-200/40 dark:border-stone-800/60 space-y-3 transition-colors" + (isLinked ? " hover:border-stone-300 dark:hover:border-stone-600" : "");
                 wrap.innerHTML = `
                     <div class="flex justify-between items-center text-[10px] font-bold text-stone-400 dark:text-stone-500 uppercase tracking-widest">
                         <span>${ref.collection} ${ref.number ? `№${ref.number}` : ''} ${ref.narrator ? `• ${ref.narrator}` : ''}</span>
@@ -690,7 +690,7 @@ function normalizeString(str) {
             duaSection.classList.remove('hidden');
             item.duas.forEach(dua => {
                 const wrap = document.createElement('div');
-                wrap.className = "p-4 rounded-2xl bg-stone-100/50 dark:bg-[#141614]/50 border border-stone-200/40 dark:border-stone-800/60 space-y-3";
+                wrap.className = "p-4 rounded-2xl bg-stone-100/50 dark:bg-[#171717]/50 border border-stone-200/40 dark:border-stone-800/60 space-y-3";
                                 wrap.innerHTML = `
                             ${dua.title && isNaN(dua.title) && dua.title !== "-" ? `<div class="text-[10px] font-bold text-stone-400 dark:text-stone-500 uppercase tracking-widest mb-2">${dua.title}</div>` : ''}
 
@@ -733,7 +733,7 @@ function normalizeString(str) {
             namesGrid.innerHTML = '';
             namesGrid.className = "flex justify-center items-center h-48 w-full col-span-full transition-all duration-300";
             namesGrid.innerHTML = `
-                <div class="text-center p-6 bg-stone-100/50 dark:bg-[#141614]/50 border border-stone-200/50 dark:border-stone-800/60 rounded-2xl max-w-sm w-full">
+                <div class="text-center p-6 bg-stone-100/50 dark:bg-[#171717]/50 border border-stone-200/50 dark:border-stone-800/60 rounded-2xl max-w-sm w-full">
                     <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-8 h-8 mx-auto text-stone-400 mb-3">
                         <path stroke-linecap="round" stroke-linejoin="round" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z" />
                     </svg>
